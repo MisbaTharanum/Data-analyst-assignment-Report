@@ -1,0 +1,501 @@
+Company,Job Title,Industry,Location,Employment Type,Experience Level,Remote Flexibility,Salary (Annual),Currency,Years of Experience,Job Satisfaction Score (1-10),Tech Stack,Perks,Last Promotion (Years Ago),Salary_USD
+Microsoft,Data Analyst,Media,Austin,Part-time,Mid,Remote,155200.11,AUD,1.3,7,"Python, SQL",Stock Options,0.47,100880.0715
+Apple,Data Scientist,Retail,San Francisco,Part-time,Lead,Remote,106365.54,INR,12.1,1,"JavaScript, React",Gym Membership,1.7,1276.38648
+Amazon,Software Engineer,Healthcare,San Francisco,Full-time,Lead,Remote,91026.49,INR,9.1,1,"C#, .NET",Gym Membership,2.68,1092.31788
+Tesla,Data Analyst,Retail,Austin,Contract,Mid,Onsite,41824.38,EUR,11.6,2,"JavaScript, React",Stock Options,1.9,45170.3304
+Adobe,DevOps Engineer,Healthcare,New York,Contract,Senior,Remote,143929.78,USD,9.1,3,"Go, Kubernetes",Health Insurance,0.82,143929.78
+Tesla,Product Manager,Media,Chicago,Part-time,Senior,Remote,68938.17,USD,12.1,7,"Java, Spring",Stock Options,1.05,68938.17
+IBM,DevOps Engineer,Healthcare,New York,Internship,Lead,Onsite,108004.81,INR,2.1,9,"Go, Kubernetes",Flexible Hours,3.74,1296.05772
+Tesla,Data Scientist,Education,Austin,Part-time,Mid,Onsite,113897.69,USD,12.9,3,"C#, .NET",Health Insurance,3.96,113897.69
+Tesla,Data Scientist,Tech,Seattle,Internship,Lead,Onsite,72740.4,AUD,12.9,1,"C#, .NET",Stock Options,3.41,47281.26
+Salesforce,Product Manager,Media,Austin,Full-time,Senior,Hybrid,56886.82,USD,14.3,5,"Go, Kubernetes",Health Insurance,2.54,56886.82
+Microsoft,DevOps Engineer,Healthcare,Boston,Part-time,Mid,Hybrid,159626.84,AUD,14.3,9,"Python, SQL",Remote Stipend,1.62,103757.446
+Google,Data Analyst,Healthcare,Boston,Contract,Mid,Remote,70948.17,AUD,14.2,2,"C#, .NET",Gym Membership,4.08,46116.3105
+Salesforce,Software Engineer,Finance,Chicago,Internship,Mid,Hybrid,119704.54,AUD,6.3,4,"Go, Kubernetes",Health Insurance,3.56,77807.951
+Tesla,DevOps Engineer,Media,Austin,Internship,Lead,Remote,72143.95,USD,5.1,10,"Go, Kubernetes",Health Insurance,2.94,72143.95
+Google,Data Analyst,Media,Chicago,Full-time,Mid,Remote,183921.4,INR,1.1,4,"Java, Spring",Gym Membership,1.07,2207.0568
+Amazon,DevOps Engineer,Retail,Remote,Internship,Mid,Hybrid,167274.49,EUR,1.4,7,"Java, Spring",Gym Membership,2.06,180656.4492
+Google,DevOps Engineer,Media,Chicago,Full-time,Entry,Hybrid,153796.31,USD,3.7,4,"Go, Kubernetes",Gym Membership,0.7,153796.31
+Amazon,Product Manager,Education,New York,Full-time,Lead,Onsite,46644.48,AUD,12.5,2,"JavaScript, React",Health Insurance,2.03,30318.912
+Adobe,Software Engineer,Education,San Francisco,Part-time,Lead,Remote,197502.5,INR,13.9,8,"Java, Spring",Gym Membership,3.48,2370.03
+Salesforce,DevOps Engineer,Media,Seattle,Part-time,Mid,Hybrid,67009.15,USD,8.7,9,"Python, SQL",Flexible Hours,0.29,67009.15
+IBM,UX Designer,Retail,Boston,Part-time,Entry,Onsite,43618.95,EUR,1,2,"C#, .NET",Health Insurance,2.02,47108.466
+IBM,Software Engineer,Retail,Remote,Full-time,Entry,Hybrid,141753.44,AUD,7.8,5,"JavaScript, React",Flexible Hours,1.19,92139.736
+Tesla,Software Engineer,Media,Chicago,Contract,Lead,Hybrid,187933.12,USD,0.1,10,"Go, Kubernetes",Stock Options,0.37,187933.12
+Apple,Data Scientist,Healthcare,New York,Contract,Entry,Remote,92819.61,EUR,6.6,9,"C#, .NET",Flexible Hours,3.06,100245.1788
+Salesforce,Data Analyst,Media,Boston,Contract,Entry,Remote,74959.21,USD,11.1,3,"Java, Spring",Flexible Hours,3.02,74959.21
+Netflix,Software Engineer,Media,Chicago,Contract,Lead,Hybrid,183907.2,USD,1.4,7,"Java, Spring",Stock Options,0.02,183907.2
+Amazon,DevOps Engineer,Healthcare,New York,Internship,Lead,Onsite,31643.85,USD,14.2,3,"Go, Kubernetes",Stock Options,4.17,31643.85
+IBM,Data Scientist,Finance,Seattle,Part-time,Entry,Hybrid,91990.76,USD,13.5,4,"C#, .NET",Health Insurance,3.33,91990.76
+Netflix,Data Scientist,Education,Remote,Part-time,Mid,Remote,195955.03,EUR,13.2,1,"JavaScript, React",Flexible Hours,3.91,211631.4324
+Tesla,DevOps Engineer,Media,Boston,Part-time,Senior,Remote,163853.67,USD,5.7,1,"R, Tableau",Health Insurance,1,163853.67
+Adobe,Product Manager,Healthcare,Boston,Part-time,Mid,Remote,142205.64,GBP,4.9,2,"Java, Spring",Flexible Hours,3.21,180601.1628
+Tesla,DevOps Engineer,Retail,Austin,Full-time,Entry,Hybrid,60356.53,INR,0.6,10,"R, Tableau",Flexible Hours,3.64,724.27836
+Netflix,UX Designer,Retail,Remote,Full-time,Lead,Onsite,62313.39,USD,10.6,1,"Go, Kubernetes",Remote Stipend,3.43,62313.39
+Apple,Product Manager,Education,San Francisco,Contract,Senior,Onsite,174162.6,INR,7.6,7,"Java, Spring",Gym Membership,3.49,2089.9512
+Salesforce,Software Engineer,Finance,Seattle,Internship,Mid,Onsite,126747.89,GBP,8.2,1,"Java, Spring",Flexible Hours,1.05,160969.8203
+IBM,Data Scientist,Media,Austin,Internship,Lead,Hybrid,144856.63,AUD,7.1,3,"C#, .NET",Stock Options,1.42,94156.8095
+IBM,Product Manager,Tech,Boston,Part-time,Senior,Remote,167115.69,EUR,0.4,4,"R, Tableau",Remote Stipend,4.25,180484.9452
+Microsoft,UX Designer,Education,Chicago,Part-time,Lead,Hybrid,97940.99,EUR,9.8,1,"Python, SQL",Gym Membership,1.09,105776.2692
+Salesforce,UX Designer,Tech,Remote,Part-time,Entry,Hybrid,52667.65,GBP,10,9,"Go, Kubernetes",Flexible Hours,4.75,66887.9155
+Adobe,Data Scientist,Media,Remote,Internship,Lead,Remote,156421.43,GBP,6.8,4,"C#, .NET",Flexible Hours,3.83,198655.2161
+Salesforce,UX Designer,Media,New York,Contract,Lead,Remote,151302.63,EUR,4.1,6,"Go, Kubernetes",Stock Options,0.69,163406.8404
+Apple,UX Designer,Media,New York,Part-time,Entry,Hybrid,99291.89,AUD,7,1,"JavaScript, React",Gym Membership,1.95,64539.7285
+IBM,DevOps Engineer,Tech,Boston,Internship,Lead,Remote,190266.08,INR,11.3,7,"Go, Kubernetes",Remote Stipend,4,2283.19296
+Apple,UX Designer,Finance,Austin,Internship,Lead,Remote,96105.72,GBP,10.9,8,"JavaScript, React",Remote Stipend,2.67,122054.2644
+Tesla,Data Scientist,Retail,Chicago,Full-time,Entry,Onsite,102864.17,GBP,2.7,5,"R, Tableau",Flexible Hours,1.06,130637.4959
+Netflix,Product Manager,Education,Austin,Internship,Senior,Remote,109952.16,AUD,0.8,6,"JavaScript, React",Stock Options,3.91,71468.904
+Google,Data Analyst,Finance,New York,Full-time,Mid,Remote,51457.57,USD,8.5,4,"R, Tableau",Flexible Hours,3.83,51457.57
+Amazon,Data Scientist,Retail,Chicago,Full-time,Mid,Hybrid,48376.79,USD,13.9,10,"C#, .NET",Gym Membership,1.98,48376.79
+Apple,Data Analyst,Retail,Chicago,Part-time,Entry,Onsite,161321.75,AUD,12.1,10,"Python, SQL",Flexible Hours,2.66,104859.1375
+Netflix,Data Analyst,Retail,Chicago,Contract,Entry,Hybrid,169796.26,USD,6.5,6,"C#, .NET",Gym Membership,3.54,169796.26
+Tesla,Software Engineer,Media,Remote,Contract,Lead,Hybrid,104047.66,AUD,4,4,"Python, SQL",Flexible Hours,4.41,67630.979
+Apple,UX Designer,Retail,Remote,Internship,Senior,Remote,114032.11,INR,2.7,4,"Java, Spring",Flexible Hours,1.7,1368.38532
+IBM,DevOps Engineer,Healthcare,Remote,Full-time,Mid,Remote,71030.53,GBP,7.3,4,"C#, .NET",Gym Membership,3.23,90208.7731
+Adobe,UX Designer,Tech,San Francisco,Contract,Mid,Hybrid,147603.82,INR,10,6,"R, Tableau",Remote Stipend,2.65,1771.24584
+Tesla,DevOps Engineer,Retail,Austin,Contract,Lead,Hybrid,82125.91,EUR,1.8,4,"Java, Spring",Stock Options,3.71,88695.9828
+Amazon,Software Engineer,Finance,Chicago,Internship,Senior,Onsite,130229.77,AUD,9,2,"JavaScript, React",Flexible Hours,1.14,84649.3505
+Amazon,Product Manager,Tech,Chicago,Part-time,Senior,Remote,195630.14,AUD,4.4,3,"C#, .NET",Gym Membership,0.51,127159.591
+Google,Data Scientist,Healthcare,Seattle,Internship,Lead,Hybrid,61341.82,USD,3.8,8,"Python, SQL",Stock Options,2,61341.82
+Microsoft,Data Scientist,Media,Chicago,Full-time,Mid,Remote,167894.15,INR,1.3,4,"Python, SQL",Remote Stipend,3.82,2014.7298
+IBM,Data Scientist,Retail,New York,Internship,Lead,Hybrid,80550.03,AUD,14.9,5,"Go, Kubernetes",Remote Stipend,0.3,52357.5195
+Microsoft,Software Engineer,Media,New York,Contract,Entry,Remote,70777.08,AUD,1.1,1,"R, Tableau",Gym Membership,3.45,46005.102
+Adobe,Product Manager,Tech,New York,Contract,Senior,Onsite,176133.14,USD,10.3,5,"C#, .NET",Remote Stipend,3.31,176133.14
+Apple,UX Designer,Tech,Remote,Part-time,Mid,Hybrid,170527.3,USD,0.9,5,"Go, Kubernetes",Remote Stipend,4.61,170527.3
+Adobe,Data Analyst,Education,Chicago,Contract,Lead,Hybrid,115080.27,GBP,6.6,10,"Python, SQL",Gym Membership,3.67,146151.9429
+IBM,Product Manager,Tech,San Francisco,Part-time,Entry,Onsite,169641.61,AUD,0.6,3,"R, Tableau",Remote Stipend,3.26,110267.0465
+Meta,Software Engineer,Retail,Seattle,Internship,Entry,Hybrid,89153.38,INR,4.8,2,"JavaScript, React",Flexible Hours,2.06,1069.84056
+Adobe,Product Manager,Media,Seattle,Full-time,Lead,Remote,83467.92,INR,1.7,7,"Go, Kubernetes",Stock Options,3.29,1001.61504
+Salesforce,UX Designer,Education,San Francisco,Part-time,Senior,Onsite,158595.34,GBP,11.4,4,"Java, Spring",Remote Stipend,0.66,201416.0818
+Meta,UX Designer,Media,Seattle,Full-time,Entry,Onsite,133508.18,EUR,10.6,5,"Go, Kubernetes",Stock Options,2.76,144188.8344
+Microsoft,Software Engineer,Tech,Seattle,Full-time,Mid,Hybrid,188551.02,INR,7.6,5,"R, Tableau",Gym Membership,4.9,2262.61224
+Apple,UX Designer,Retail,New York,Internship,Mid,Onsite,116400.95,EUR,13,5,"R, Tableau",Flexible Hours,4.67,125713.026
+Salesforce,Product Manager,Tech,Austin,Contract,Lead,Remote,105913.06,GBP,5.2,9,"Go, Kubernetes",Gym Membership,2.28,134509.5862
+Netflix,Software Engineer,Media,New York,Internship,Mid,Hybrid,37420.04,GBP,10.6,7,"R, Tableau",Health Insurance,2.48,47523.4508
+Google,Software Engineer,Retail,Remote,Contract,Entry,Hybrid,46950.99,GBP,0.2,3,"R, Tableau",Health Insurance,0.37,59627.7573
+Meta,Product Manager,Retail,Chicago,Internship,Entry,Hybrid,174898.03,AUD,5.7,6,"C#, .NET",Gym Membership,4.36,113683.7195
+Google,Data Scientist,Tech,New York,Contract,Mid,Onsite,45364.49,USD,11.4,2,"R, Tableau",Health Insurance,3.47,45364.49
+Google,Data Analyst,Healthcare,Boston,Full-time,Senior,Hybrid,93722.99,EUR,3.7,7,"Go, Kubernetes",Health Insurance,0.85,101220.8292
+Microsoft,Data Scientist,Education,Remote,Part-time,Lead,Onsite,54330.01,GBP,9.6,8,"Java, Spring",Stock Options,4.49,68999.1127
+Adobe,Product Manager,Media,Remote,Part-time,Entry,Hybrid,190690.06,AUD,4.5,7,"C#, .NET",Flexible Hours,2.28,123948.539
+Meta,Software Engineer,Education,Boston,Internship,Entry,Remote,94831.93,INR,8.6,5,"Python, SQL",Gym Membership,1.37,1137.98316
+IBM,DevOps Engineer,Media,San Francisco,Internship,Senior,Remote,133201.05,INR,3.3,4,"Go, Kubernetes",Flexible Hours,3.39,1598.4126
+Amazon,DevOps Engineer,Tech,Chicago,Full-time,Senior,Hybrid,35671.97,INR,11,2,"Java, Spring",Flexible Hours,3.74,428.06364
+Amazon,Software Engineer,Finance,Boston,Contract,Senior,Remote,73684.91,GBP,14.5,5,"C#, .NET",Flexible Hours,4.02,93579.8357
+Adobe,Data Analyst,Finance,Boston,Part-time,Lead,Onsite,92181.76,GBP,0.2,9,"Python, SQL",Gym Membership,1.84,117070.8352
+Meta,Data Scientist,Education,Boston,Contract,Entry,Onsite,69749.72,USD,9.3,9,"Java, Spring",Remote Stipend,1.11,69749.72
+Microsoft,DevOps Engineer,Education,Chicago,Contract,Lead,Remote,53762.09,USD,4.6,8,"Python, SQL",Stock Options,1.17,53762.09
+Salesforce,Software Engineer,Education,Seattle,Contract,Lead,Onsite,156185.73,EUR,13.3,2,"R, Tableau",Remote Stipend,2.04,168680.5884
+Meta,Data Analyst,Media,Austin,Part-time,Lead,Hybrid,191594.38,INR,1.5,6,"Go, Kubernetes",Flexible Hours,0.3,2299.13256
+Meta,Software Engineer,Tech,Boston,Internship,Entry,Onsite,66057.99,AUD,14.6,1,"Java, Spring",Health Insurance,4.94,42937.6935
+IBM,Software Engineer,Tech,Boston,Part-time,Mid,Remote,85855.12,EUR,11.8,10,"Python, SQL",Flexible Hours,4.29,92723.5296
+Amazon,Software Engineer,Retail,Austin,Part-time,Entry,Onsite,177296.14,EUR,0.2,4,"Go, Kubernetes",Flexible Hours,0.08,191479.8312
+Meta,Data Analyst,Finance,Chicago,Internship,Entry,Onsite,40804.87,GBP,11.7,9,"Go, Kubernetes",Stock Options,2.26,51822.1849
+Apple,Data Scientist,Tech,Chicago,Contract,Lead,Onsite,193884.45,USD,15,7,"R, Tableau",Stock Options,2.45,193884.45
+Adobe,Data Analyst,Tech,Austin,Part-time,Entry,Remote,76752.72,AUD,8.2,6,"R, Tableau",Remote Stipend,2.65,49889.268
+Adobe,Data Scientist,Retail,Seattle,Full-time,Entry,Onsite,140655.83,AUD,10.8,4,"R, Tableau",Gym Membership,4.44,91426.2895
+Tesla,Product Manager,Education,Seattle,Internship,Entry,Hybrid,102549.88,INR,5.6,3,"C#, .NET",Gym Membership,0.34,1230.59856
+Microsoft,Data Analyst,Education,San Francisco,Contract,Mid,Onsite,40196.77,AUD,8.4,2,"R, Tableau",Flexible Hours,4.37,26127.9005
+Tesla,DevOps Engineer,Tech,Austin,Contract,Senior,Remote,128246.15,EUR,2.3,8,"JavaScript, React",Stock Options,1.75,138505.842
+Salesforce,Product Manager,Tech,Boston,Contract,Mid,Hybrid,173676.38,AUD,9.2,9,"Python, SQL",Remote Stipend,4.65,112889.647
+Meta,Data Analyst,Finance,Austin,Contract,Senior,Hybrid,31037.98,EUR,8.5,7,"Python, SQL",Health Insurance,3.7,33521.0184
+Google,Data Analyst,Media,Remote,Part-time,Lead,Hybrid,107119.78,EUR,5.6,6,"Go, Kubernetes",Remote Stipend,0.42,115689.3624
+Google,Software Engineer,Finance,Boston,Full-time,Entry,Hybrid,105329.21,GBP,7.3,8,"R, Tableau",Flexible Hours,1.08,133768.0967
+Salesforce,Data Analyst,Healthcare,Seattle,Full-time,Senior,Onsite,145342.66,GBP,7.9,5,"Python, SQL",Health Insurance,1.98,184585.1782
+IBM,Data Analyst,Tech,New York,Contract,Mid,Remote,159907.35,INR,4.9,1,"R, Tableau",Gym Membership,0.88,1918.8882
+Tesla,Data Scientist,Media,New York,Contract,Entry,Hybrid,176499.94,USD,6.5,8,"Python, SQL",Flexible Hours,2.88,176499.94
+IBM,UX Designer,Media,Chicago,Internship,Senior,Remote,98855.49,INR,2.6,10,"R, Tableau",Flexible Hours,0.44,1186.26588
+Microsoft,Software Engineer,Education,Remote,Internship,Entry,Hybrid,177989.15,INR,3.3,3,"Python, SQL",Remote Stipend,3.17,2135.8698
+Salesforce,Data Scientist,Finance,Boston,Contract,Senior,Onsite,192897.97,EUR,3.5,3,"Java, Spring",Health Insurance,0.87,208329.8076
+Amazon,DevOps Engineer,Tech,New York,Internship,Lead,Onsite,159179.12,GBP,10.2,10,"C#, .NET",Remote Stipend,1.62,202157.4824
+Netflix,Software Engineer,Education,San Francisco,Internship,Lead,Onsite,81479.47,INR,8.9,6,"Go, Kubernetes",Stock Options,1.55,977.75364
+Adobe,Data Analyst,Tech,Austin,Contract,Entry,Onsite,176922.51,USD,9.2,9,"R, Tableau",Gym Membership,2.9,176922.51
+Google,UX Designer,Retail,Chicago,Part-time,Senior,Onsite,110856.93,EUR,14.4,8,"Python, SQL",Flexible Hours,4.91,119725.4844
+Microsoft,Data Scientist,Media,New York,Full-time,Mid,Onsite,104418.91,GBP,7.9,10,"JavaScript, React",Flexible Hours,1.86,132612.0157
+Meta,UX Designer,Education,Boston,Contract,Entry,Onsite,140041.91,USD,4.9,9,"C#, .NET",Gym Membership,1.42,140041.91
+IBM,Software Engineer,Healthcare,San Francisco,Part-time,Senior,Hybrid,194508.41,GBP,1.9,2,"Java, Spring",Remote Stipend,1.88,247025.6807
+Netflix,Software Engineer,Media,Chicago,Full-time,Lead,Onsite,91510.78,INR,4.6,4,"Java, Spring",Gym Membership,0.96,1098.12936
+Amazon,Software Engineer,Tech,Austin,Full-time,Entry,Onsite,87249.94,AUD,2,7,"JavaScript, React",Health Insurance,0.9,56712.461
+IBM,Software Engineer,Media,Seattle,Full-time,Lead,Hybrid,144981.7,EUR,14.5,10,"Java, Spring",Gym Membership,1.17,156580.236
+Apple,Product Manager,Education,Boston,Part-time,Senior,Onsite,191012.13,GBP,6.9,5,"R, Tableau",Remote Stipend,2.64,242585.4051
+Amazon,Software Engineer,Retail,New York,Contract,Entry,Onsite,111700.41,INR,8.3,2,"C#, .NET",Remote Stipend,4.26,1340.40492
+Meta,Data Analyst,Finance,Austin,Internship,Mid,Hybrid,45591.31,EUR,12.3,6,"Python, SQL",Gym Membership,0.27,49238.6148
+Salesforce,Product Manager,Finance,Seattle,Full-time,Senior,Remote,34791.88,USD,12.6,6,"JavaScript, React",Health Insurance,0.19,34791.88
+Adobe,DevOps Engineer,Finance,Boston,Internship,Lead,Onsite,30892.7,USD,0.3,4,"JavaScript, React",Remote Stipend,4.7,30892.7
+IBM,Data Scientist,Education,San Francisco,Contract,Mid,Hybrid,50714.22,EUR,6.3,10,"R, Tableau",Stock Options,0.55,54771.3576
+Adobe,Data Scientist,Retail,San Francisco,Part-time,Mid,Hybrid,102970.61,AUD,5.3,10,"R, Tableau",Health Insurance,3.32,66930.8965
+Microsoft,Data Scientist,Healthcare,San Francisco,Full-time,Lead,Hybrid,37400.85,GBP,14.7,5,"C#, .NET",Stock Options,1.79,47499.0795
+Microsoft,Product Manager,Finance,Chicago,Full-time,Senior,Remote,37537.07,AUD,5.1,3,"C#, .NET",Gym Membership,4.9,24399.0955
+Adobe,DevOps Engineer,Finance,Boston,Part-time,Entry,Onsite,161952.37,GBP,0.6,4,"Python, SQL",Health Insurance,4.43,205679.5099
+Netflix,Product Manager,Retail,Seattle,Internship,Senior,Remote,158059.46,EUR,4.3,1,"C#, .NET",Flexible Hours,1.37,170704.2168
+Netflix,UX Designer,Education,Chicago,Internship,Lead,Hybrid,195533.01,GBP,10.4,6,"Go, Kubernetes",Flexible Hours,4.01,248326.9227
+Tesla,Data Analyst,Education,Remote,Part-time,Senior,Hybrid,47441.64,INR,9.9,5,"R, Tableau",Remote Stipend,3.59,569.29968
+Amazon,DevOps Engineer,Education,Austin,Internship,Entry,Onsite,177906.32,INR,9.2,7,"Java, Spring",Stock Options,0.38,2134.87584
+Tesla,Product Manager,Retail,Boston,Part-time,Entry,Remote,174273.78,GBP,0.5,2,"JavaScript, React",Flexible Hours,1.81,221327.7006
+IBM,Data Analyst,Retail,New York,Internship,Senior,Hybrid,105469.68,USD,8.6,9,"Java, Spring",Gym Membership,1.57,105469.68
+Meta,Software Engineer,Tech,San Francisco,Part-time,Lead,Onsite,95787.85,AUD,1.8,5,"C#, .NET",Gym Membership,1.07,62262.1025
+IBM,Product Manager,Media,Seattle,Part-time,Entry,Remote,174980.47,GBP,2.6,8,"Python, SQL",Flexible Hours,3.34,222225.1969
+Microsoft,Data Scientist,Retail,Austin,Contract,Mid,Onsite,150625.84,EUR,11.9,9,"JavaScript, React",Stock Options,4.93,162675.9072
+Amazon,Software Engineer,Education,San Francisco,Contract,Senior,Hybrid,166622.49,AUD,1.9,2,"Python, SQL",Flexible Hours,1.99,108304.6185
+Adobe,Data Scientist,Education,Boston,Internship,Entry,Remote,195304.55,USD,6.7,9,"Java, Spring",Health Insurance,4.39,195304.55
+Salesforce,DevOps Engineer,Retail,New York,Part-time,Lead,Onsite,184821.09,USD,12.5,9,"JavaScript, React",Flexible Hours,0.82,184821.09
+Netflix,DevOps Engineer,Finance,Austin,Contract,Entry,Hybrid,63371.33,AUD,4.1,5,"Go, Kubernetes",Remote Stipend,0.47,41191.3645
+Amazon,Data Scientist,Retail,New York,Part-time,Senior,Onsite,37003.03,USD,1.2,10,"Java, Spring",Health Insurance,3.83,37003.03
+Tesla,Data Scientist,Media,San Francisco,Internship,Senior,Onsite,192630.53,GBP,3.7,7,"Java, Spring",Gym Membership,0.36,244640.7731
+Google,Software Engineer,Education,Seattle,Internship,Lead,Remote,87832.74,EUR,4.7,6,"C#, .NET",Flexible Hours,4.88,94859.3592
+Amazon,Product Manager,Retail,Remote,Full-time,Senior,Remote,109300.34,INR,6.7,3,"Python, SQL",Stock Options,1.45,1311.60408
+Tesla,Data Scientist,Education,New York,Part-time,Senior,Onsite,152591.83,EUR,11.4,8,"Go, Kubernetes",Gym Membership,2.49,164799.1764
+Meta,UX Designer,Tech,San Francisco,Internship,Lead,Remote,66574.55,INR,0.7,5,"R, Tableau",Remote Stipend,4.41,798.8946
+Adobe,Product Manager,Retail,San Francisco,Full-time,Lead,Remote,180017.47,INR,11.5,6,"Python, SQL",Gym Membership,0.26,2160.20964
+Salesforce,Software Engineer,Healthcare,Remote,Contract,Entry,Hybrid,115723.44,AUD,4.2,10,"C#, .NET",Remote Stipend,0.59,75220.236
+Microsoft,UX Designer,Healthcare,Boston,Contract,Senior,Remote,63839.84,AUD,6,1,"Python, SQL",Stock Options,0.69,41495.896
+Netflix,UX Designer,Retail,Seattle,Part-time,Mid,Hybrid,188332.69,INR,2.4,10,"C#, .NET",Flexible Hours,2.97,2259.99228
+Salesforce,Data Scientist,Retail,Seattle,Contract,Lead,Remote,92620.83,USD,14.7,10,"Java, Spring",Stock Options,2.98,92620.83
+Meta,DevOps Engineer,Retail,Remote,Part-time,Entry,Onsite,111676.29,AUD,9.4,10,"R, Tableau",Health Insurance,4.11,72589.5885
+Apple,Data Analyst,Retail,Chicago,Full-time,Mid,Remote,104976.56,GBP,2.3,4,"R, Tableau",Remote Stipend,3.87,133320.2312
+Adobe,DevOps Engineer,Media,San Francisco,Part-time,Mid,Onsite,85258.42,GBP,7.9,6,"JavaScript, React",Gym Membership,4.56,108278.1934
+Netflix,Data Scientist,Healthcare,Chicago,Contract,Lead,Remote,192747.36,INR,8.4,4,"Java, Spring",Flexible Hours,3.52,2312.96832
+Adobe,Product Manager,Education,Austin,Contract,Senior,Remote,127491.06,AUD,5.7,7,"Java, Spring",Health Insurance,1.45,82869.189
+Meta,DevOps Engineer,Tech,Austin,Internship,Senior,Onsite,111443.47,EUR,12.4,5,"Go, Kubernetes",Flexible Hours,0.69,120358.9476
+IBM,DevOps Engineer,Retail,New York,Part-time,Entry,Onsite,183881.31,EUR,9.6,1,"Python, SQL",Gym Membership,1.65,198591.8148
+Adobe,Data Analyst,Media,Boston,Part-time,Entry,Onsite,196244.82,EUR,6.1,8,"R, Tableau",Health Insurance,3.78,211944.4056
+Meta,Product Manager,Healthcare,Chicago,Full-time,Entry,Onsite,127602.67,AUD,11.1,1,"JavaScript, React",Gym Membership,4.41,82941.7355
+Amazon,Data Analyst,Education,Boston,Internship,Mid,Onsite,193562.33,INR,13.2,1,"Java, Spring",Remote Stipend,3.01,2322.74796
+Netflix,Product Manager,Education,Chicago,Internship,Mid,Onsite,109563.53,EUR,12.1,6,"JavaScript, React",Gym Membership,3.24,118328.6124
+Amazon,Data Analyst,Media,Austin,Contract,Mid,Remote,133862.26,GBP,12.4,9,"Java, Spring",Stock Options,2,170005.0702
+Microsoft,Software Engineer,Finance,Seattle,Contract,Mid,Remote,74333.5,EUR,6.7,5,"Java, Spring",Flexible Hours,2.91,80280.18
+IBM,Data Analyst,Healthcare,Chicago,Contract,Mid,Remote,143523.64,GBP,4.6,7,"C#, .NET",Remote Stipend,4.62,182275.0228
+Meta,DevOps Engineer,Tech,Chicago,Contract,Senior,Onsite,67544.37,EUR,7.2,8,"C#, .NET",Remote Stipend,1.87,72947.9196
+Salesforce,UX Designer,Retail,Boston,Part-time,Mid,Onsite,158305.72,USD,7.9,9,"C#, .NET",Flexible Hours,0.39,158305.72
+IBM,Data Analyst,Tech,Boston,Part-time,Mid,Remote,85780,AUD,6.6,4,"C#, .NET",Remote Stipend,2.44,55757
+Salesforce,UX Designer,Tech,Seattle,Part-time,Lead,Hybrid,125864.9,AUD,6.9,5,"C#, .NET",Stock Options,1.98,81812.185
+Google,DevOps Engineer,Finance,Remote,Full-time,Entry,Hybrid,88569.91,USD,8.1,1,"Python, SQL",Gym Membership,0.16,88569.91
+Tesla,Software Engineer,Finance,Boston,Internship,Senior,Hybrid,106251.31,GBP,5.6,9,"JavaScript, React",Flexible Hours,0.59,134939.1637
+Salesforce,UX Designer,Retail,New York,Part-time,Entry,Remote,196343.42,GBP,10.1,9,"R, Tableau",Remote Stipend,1.9,249356.1434
+Apple,Software Engineer,Education,Austin,Part-time,Senior,Remote,189359.76,USD,0.5,7,"Go, Kubernetes",Stock Options,1.2,189359.76
+Microsoft,Data Analyst,Retail,San Francisco,Internship,Entry,Remote,155891.98,GBP,6.6,9,"JavaScript, React",Stock Options,0.7,197982.8146
+Meta,Software Engineer,Media,Remote,Contract,Senior,Remote,81299.95,EUR,14.8,9,"JavaScript, React",Gym Membership,1.5,87803.946
+Google,Data Scientist,Retail,Chicago,Part-time,Lead,Onsite,114255.53,INR,14.1,7,"Go, Kubernetes",Flexible Hours,3.48,1371.06636
+Tesla,Software Engineer,Healthcare,Seattle,Part-time,Lead,Remote,174387.96,INR,12.9,3,"R, Tableau",Stock Options,2.81,2092.65552
+Tesla,Data Scientist,Retail,New York,Internship,Mid,Hybrid,64567.24,USD,13.8,6,"Python, SQL",Remote Stipend,3.62,64567.24
+Apple,Data Analyst,Healthcare,Seattle,Full-time,Entry,Remote,166790.61,AUD,10.9,9,"JavaScript, React",Gym Membership,1.04,108413.8965
+Netflix,Product Manager,Tech,New York,Part-time,Entry,Onsite,199927.24,GBP,13.7,10,"C#, .NET",Health Insurance,1.98,253907.5948
+Apple,Data Scientist,Healthcare,Boston,Contract,Lead,Hybrid,120720.52,INR,4.6,6,"Go, Kubernetes",Gym Membership,2.33,1448.64624
+Adobe,Product Manager,Finance,Austin,Contract,Lead,Remote,125629.2,EUR,11.1,1,"Java, Spring",Remote Stipend,4.67,135679.536
+IBM,DevOps Engineer,Education,Austin,Part-time,Mid,Hybrid,69103.17,AUD,12.5,8,"Go, Kubernetes",Flexible Hours,1.29,44917.0605
+Adobe,DevOps Engineer,Media,Chicago,Internship,Lead,Remote,154571.28,INR,2.5,9,"R, Tableau",Health Insurance,4.58,1854.85536
+Salesforce,DevOps Engineer,Tech,Remote,Full-time,Entry,Onsite,38247.45,USD,6.2,4,"Python, SQL",Health Insurance,0.05,38247.45
+Salesforce,UX Designer,Healthcare,San Francisco,Internship,Lead,Remote,31124.1,AUD,6.2,1,"Go, Kubernetes",Flexible Hours,2.68,20230.665
+Meta,Data Analyst,Retail,Boston,Internship,Mid,Remote,186068.3,AUD,2.2,4,"Go, Kubernetes",Remote Stipend,1.26,120944.395
+Netflix,Product Manager,Education,San Francisco,Contract,Lead,Hybrid,126050.37,EUR,4.5,2,"C#, .NET",Stock Options,0.47,136134.3996
+Tesla,UX Designer,Retail,Seattle,Full-time,Entry,Onsite,59135.21,GBP,12.7,6,"Go, Kubernetes",Stock Options,4.47,75101.7167
+Google,Software Engineer,Finance,Boston,Internship,Senior,Remote,187107.08,INR,13.5,10,"C#, .NET",Stock Options,0.9,2245.28496
+Netflix,Data Analyst,Finance,Remote,Part-time,Lead,Remote,80877.07,AUD,3.6,7,"C#, .NET",Remote Stipend,1.66,52570.0955
+Amazon,DevOps Engineer,Media,San Francisco,Contract,Entry,Remote,104305,USD,5.1,10,"Go, Kubernetes",Gym Membership,4.84,104305
+Netflix,Data Analyst,Media,Austin,Internship,Lead,Remote,90487.9,GBP,6.5,10,"C#, .NET",Gym Membership,0.43,114919.633
+IBM,Product Manager,Finance,Chicago,Full-time,Entry,Hybrid,56217.56,EUR,11.1,6,"Java, Spring",Stock Options,0.46,60714.9648
+Meta,UX Designer,Healthcare,Boston,Contract,Entry,Remote,44840.53,GBP,6.7,9,"Go, Kubernetes",Gym Membership,0.52,56947.4731
+Microsoft,Product Manager,Retail,San Francisco,Contract,Lead,Remote,79614.05,GBP,11.7,9,"JavaScript, React",Remote Stipend,2.61,101109.8435
+Tesla,Software Engineer,Finance,Austin,Contract,Senior,Hybrid,54808.92,EUR,6.5,7,"Java, Spring",Gym Membership,3.91,59193.6336
+Netflix,Product Manager,Finance,Chicago,Internship,Mid,Hybrid,48185.3,INR,0.1,7,"Java, Spring",Remote Stipend,1.9,578.2236
+Netflix,UX Designer,Healthcare,Seattle,Part-time,Senior,Hybrid,132545.92,EUR,7.2,3,"R, Tableau",Flexible Hours,1.46,143149.5936
+Adobe,Data Scientist,Finance,Austin,Internship,Senior,Hybrid,92052.64,AUD,3,9,"JavaScript, React",Remote Stipend,0.13,59834.216
+Adobe,DevOps Engineer,Finance,Seattle,Contract,Entry,Hybrid,144406.2,EUR,9.5,4,"Java, Spring",Health Insurance,3.58,155958.696
+Tesla,Data Analyst,Education,Remote,Internship,Lead,Onsite,116124.15,GBP,8.2,6,"C#, .NET",Remote Stipend,2.97,147477.6705
+Microsoft,Data Analyst,Finance,Chicago,Contract,Mid,Onsite,134155.24,AUD,14.8,7,"Java, Spring",Gym Membership,0.53,87200.906
+Microsoft,Product Manager,Finance,Remote,Part-time,Lead,Hybrid,96492.81,AUD,10.4,3,"Java, Spring",Stock Options,2.41,62720.3265
+Meta,UX Designer,Tech,San Francisco,Part-time,Senior,Hybrid,88321.34,EUR,7.8,6,"R, Tableau",Stock Options,2.19,95387.0472
+Adobe,Product Manager,Tech,Austin,Full-time,Entry,Remote,174360.6,USD,10.2,3,"C#, .NET",Health Insurance,2.58,174360.6
+Salesforce,Software Engineer,Healthcare,Remote,Internship,Lead,Remote,165618.48,EUR,2.8,7,"R, Tableau",Stock Options,3.69,178867.9584
+Apple,UX Designer,Retail,Seattle,Internship,Entry,Onsite,66515.34,INR,11.3,2,"Go, Kubernetes",Stock Options,4,798.18408
+Salesforce,Software Engineer,Healthcare,Austin,Part-time,Lead,Remote,74600.08,GBP,7.9,6,"Go, Kubernetes",Gym Membership,3.06,94742.1016
+IBM,Data Analyst,Healthcare,Austin,Internship,Mid,Onsite,150018.02,INR,13.8,10,"Python, SQL",Health Insurance,1.57,1800.21624
+Apple,Product Manager,Tech,New York,Contract,Mid,Onsite,96038.76,AUD,2.1,7,"R, Tableau",Health Insurance,2.43,62425.194
+Salesforce,DevOps Engineer,Media,New York,Part-time,Lead,Hybrid,53850.41,INR,12.6,10,"Python, SQL",Flexible Hours,4.76,646.20492
+Adobe,Software Engineer,Finance,Boston,Internship,Lead,Hybrid,146398.43,GBP,10.7,8,"R, Tableau",Health Insurance,0.41,185926.0061
+Google,Software Engineer,Healthcare,San Francisco,Contract,Mid,Onsite,79073.95,GBP,8.5,8,"Go, Kubernetes",Remote Stipend,0.57,100423.9165
+Microsoft,Product Manager,Retail,Boston,Contract,Entry,Onsite,105032.32,EUR,14.8,2,"C#, .NET",Health Insurance,1.49,113434.9056
+Google,UX Designer,Healthcare,Austin,Full-time,Lead,Remote,161857.38,EUR,3.1,10,"C#, .NET",Flexible Hours,4.31,174805.9704
+IBM,DevOps Engineer,Education,New York,Part-time,Mid,Remote,166924.88,AUD,5.3,5,"Go, Kubernetes",Remote Stipend,0.84,108501.172
+Meta,Product Manager,Retail,Austin,Full-time,Mid,Hybrid,186190.68,INR,13,3,"C#, .NET",Health Insurance,1.25,2234.28816
+Netflix,Software Engineer,Media,Seattle,Internship,Mid,Onsite,137508.34,GBP,5.6,2,"C#, .NET",Stock Options,2.01,174635.5918
+Meta,DevOps Engineer,Healthcare,Seattle,Internship,Senior,Onsite,30420.42,USD,11,8,"C#, .NET",Flexible Hours,4.25,30420.42
+Salesforce,UX Designer,Finance,Seattle,Part-time,Lead,Hybrid,84887.08,INR,5.1,10,"JavaScript, React",Remote Stipend,4.26,1018.64496
+Netflix,DevOps Engineer,Tech,San Francisco,Full-time,Lead,Remote,51120.32,EUR,6.6,1,"R, Tableau",Health Insurance,4.98,55209.9456
+Amazon,DevOps Engineer,Healthcare,New York,Contract,Entry,Onsite,91274.02,USD,5.6,3,"Python, SQL",Gym Membership,3.13,91274.02
+Apple,UX Designer,Media,San Francisco,Full-time,Entry,Remote,111057.14,EUR,8.9,9,"C#, .NET",Gym Membership,0.05,119941.7112
+Netflix,Data Analyst,Education,Chicago,Part-time,Lead,Remote,68920.97,USD,11,2,"Python, SQL",Flexible Hours,1.84,68920.97
+Meta,Software Engineer,Education,Boston,Part-time,Mid,Remote,120186.41,USD,9.2,3,"R, Tableau",Flexible Hours,3.61,120186.41
+Amazon,UX Designer,Retail,Chicago,Internship,Mid,Remote,182420.8,EUR,11.3,10,"C#, .NET",Gym Membership,1.76,197014.464
+Tesla,Product Manager,Finance,New York,Contract,Entry,Remote,124077.43,AUD,10.8,5,"C#, .NET",Stock Options,4.24,80650.3295
+Meta,Software Engineer,Retail,Remote,Part-time,Lead,Hybrid,139848.86,EUR,7.4,2,"JavaScript, React",Gym Membership,3.19,151036.7688
+Microsoft,Data Scientist,Tech,Austin,Contract,Mid,Hybrid,176338.38,AUD,6.3,9,"C#, .NET",Health Insurance,3.81,114619.947
+Microsoft,Data Analyst,Retail,San Francisco,Full-time,Senior,Remote,36770.57,USD,14.2,7,"Go, Kubernetes",Flexible Hours,3.14,36770.57
+Salesforce,UX Designer,Education,Chicago,Internship,Entry,Onsite,121216.02,AUD,2.3,2,"Java, Spring",Stock Options,2.56,78790.413
+Apple,Software Engineer,Retail,Austin,Internship,Entry,Hybrid,148774.9,EUR,0.9,2,"R, Tableau",Stock Options,2.27,160676.892
+IBM,Data Analyst,Healthcare,Chicago,Part-time,Entry,Remote,150343.1,USD,2.5,6,"Go, Kubernetes",Remote Stipend,3.91,150343.1
+Meta,Software Engineer,Healthcare,New York,Contract,Entry,Remote,86951.87,GBP,4.1,2,"Java, Spring",Remote Stipend,3.14,110428.8749
+Adobe,UX Designer,Retail,Austin,Full-time,Lead,Onsite,58369.84,EUR,3.8,2,"Go, Kubernetes",Stock Options,1.14,63039.4272
+Salesforce,Data Analyst,Tech,Boston,Full-time,Mid,Remote,110199.98,GBP,13.8,3,"Python, SQL",Remote Stipend,4.02,139953.9746
+Tesla,Software Engineer,Healthcare,New York,Internship,Senior,Hybrid,170419.49,AUD,5.6,9,"C#, .NET",Stock Options,0.9,110772.6685
+Salesforce,Data Analyst,Education,San Francisco,Internship,Senior,Hybrid,85641.16,AUD,6.9,6,"JavaScript, React",Flexible Hours,2.82,55666.754
+Meta,DevOps Engineer,Retail,New York,Internship,Senior,Onsite,195215.82,EUR,11,9,"JavaScript, React",Health Insurance,0.03,210833.0856
+Tesla,Data Analyst,Finance,Remote,Contract,Entry,Hybrid,30248.55,GBP,12.7,5,"Python, SQL",Health Insurance,2.65,38415.6585
+Apple,UX Designer,Education,San Francisco,Part-time,Senior,Remote,37463.05,EUR,13.5,9,"R, Tableau",Flexible Hours,2.29,40460.094
+Microsoft,Data Scientist,Tech,Remote,Part-time,Lead,Remote,130622.28,USD,6.5,3,"JavaScript, React",Flexible Hours,1.3,130622.28
+Netflix,UX Designer,Media,Boston,Contract,Senior,Hybrid,76232.5,USD,14.2,3,"Go, Kubernetes",Stock Options,0.78,76232.5
+Amazon,UX Designer,Education,Austin,Internship,Entry,Onsite,90908.87,EUR,6.8,8,"Java, Spring",Stock Options,0.45,98181.5796
+Meta,DevOps Engineer,Media,Remote,Full-time,Mid,Hybrid,55215.05,EUR,14.5,7,"Go, Kubernetes",Stock Options,3.39,59632.254
+Meta,Software Engineer,Tech,Seattle,Internship,Mid,Remote,108547.35,EUR,1.8,1,"JavaScript, React",Health Insurance,0.99,117231.138
+Tesla,Product Manager,Media,Chicago,Full-time,Senior,Remote,33706.03,USD,3,8,"JavaScript, React",Stock Options,4.53,33706.03
+Netflix,Data Analyst,Tech,Seattle,Full-time,Mid,Onsite,103636.58,GBP,7.4,7,"C#, .NET",Gym Membership,0.86,131618.4566
+Apple,Software Engineer,Healthcare,Austin,Internship,Mid,Remote,134398.12,AUD,3.7,5,"R, Tableau",Gym Membership,4.41,87358.778
+Adobe,Data Analyst,Tech,Austin,Internship,Mid,Hybrid,63907.83,AUD,3.7,9,"Python, SQL",Gym Membership,3.91,41540.0895
+Netflix,UX Designer,Retail,Boston,Internship,Senior,Onsite,115406.85,GBP,4.1,1,"Java, Spring",Remote Stipend,1.1,146566.6995
+Meta,Data Analyst,Education,Remote,Contract,Mid,Remote,47022.84,EUR,4,1,"JavaScript, React",Remote Stipend,4.23,50784.6672
+Tesla,Product Manager,Finance,New York,Part-time,Senior,Onsite,148596.52,AUD,0.4,6,"Go, Kubernetes",Remote Stipend,0.71,96587.738
+Apple,UX Designer,Retail,Austin,Part-time,Lead,Remote,45343.75,EUR,9,1,"Go, Kubernetes",Gym Membership,0,48971.25
+IBM,Software Engineer,Finance,Austin,Part-time,Senior,Remote,33725.19,AUD,10.6,3,"Python, SQL",Remote Stipend,4.3,21921.3735
+Microsoft,Product Manager,Media,Chicago,Internship,Entry,Hybrid,81300.08,EUR,14.6,7,"C#, .NET",Gym Membership,3.25,87804.0864
+Amazon,DevOps Engineer,Retail,Chicago,Contract,Mid,Onsite,130121.53,EUR,5.7,5,"JavaScript, React",Health Insurance,3.64,140531.2524
+IBM,UX Designer,Retail,San Francisco,Part-time,Senior,Onsite,67552.19,AUD,1.6,8,"JavaScript, React",Flexible Hours,3.73,43908.9235
+Apple,Product Manager,Healthcare,New York,Full-time,Senior,Hybrid,31937.26,EUR,3.7,2,"Java, Spring",Flexible Hours,3.94,34492.2408
+Google,Data Analyst,Education,Seattle,Internship,Mid,Hybrid,113823.94,GBP,5.3,7,"Python, SQL",Gym Membership,3.94,144556.4038
+IBM,DevOps Engineer,Media,New York,Part-time,Lead,Remote,165863.08,USD,4.4,6,"Java, Spring",Stock Options,0.37,165863.08
+Amazon,UX Designer,Finance,Chicago,Full-time,Entry,Hybrid,130985.19,AUD,13.4,1,"R, Tableau",Health Insurance,3.04,85140.3735
+Tesla,Software Engineer,Tech,San Francisco,Contract,Mid,Remote,99577.58,AUD,10.8,9,"Java, Spring",Flexible Hours,1.49,64725.427
+Microsoft,Data Analyst,Education,Remote,Internship,Mid,Remote,91340.92,GBP,1.3,10,"R, Tableau",Health Insurance,0.48,116002.9684
+Apple,Software Engineer,Media,Austin,Full-time,Lead,Remote,82420.08,GBP,7.1,5,"Python, SQL",Remote Stipend,1.94,104673.5016
+Netflix,UX Designer,Healthcare,New York,Internship,Entry,Hybrid,104755.87,INR,3.4,5,"Go, Kubernetes",Stock Options,0.76,1257.07044
+Microsoft,Data Analyst,Media,Austin,Internship,Mid,Onsite,40367.24,GBP,12.3,7,"Go, Kubernetes",Gym Membership,2.86,51266.3948
+Apple,UX Designer,Healthcare,San Francisco,Internship,Entry,Onsite,127107.39,AUD,12,10,"JavaScript, React",Stock Options,4.75,82619.8035
+Adobe,Software Engineer,Finance,New York,Part-time,Mid,Remote,101973.73,GBP,3,3,"Go, Kubernetes",Flexible Hours,1.6,129506.6371
+Microsoft,Data Analyst,Education,Remote,Internship,Senior,Hybrid,118346.99,USD,11.8,10,"Go, Kubernetes",Remote Stipend,3.91,118346.99
+Microsoft,UX Designer,Finance,New York,Full-time,Entry,Onsite,162522.6,INR,13,6,"R, Tableau",Flexible Hours,1.92,1950.2712
+Adobe,Data Scientist,Retail,Seattle,Full-time,Mid,Hybrid,98505.57,AUD,9.1,7,"Python, SQL",Gym Membership,4.45,64028.6205
+Netflix,DevOps Engineer,Finance,San Francisco,Internship,Senior,Hybrid,33439.59,INR,4.7,8,"C#, .NET",Stock Options,4.86,401.27508
+Apple,Software Engineer,Healthcare,Chicago,Internship,Senior,Hybrid,153895.9,AUD,9.7,4,"R, Tableau",Health Insurance,4.57,100032.335
+Tesla,DevOps Engineer,Education,Boston,Contract,Entry,Onsite,164553.37,USD,4.7,9,"R, Tableau",Health Insurance,3.9,164553.37
+Salesforce,Data Scientist,Tech,New York,Part-time,Mid,Remote,72413.34,GBP,0.8,6,"C#, .NET",Health Insurance,1.37,91964.9418
+Adobe,Data Scientist,Education,Chicago,Full-time,Entry,Remote,93319.35,AUD,6.7,8,"Go, Kubernetes",Remote Stipend,1.75,60657.5775
+Amazon,Product Manager,Media,Boston,Full-time,Senior,Remote,95716.16,EUR,12.8,4,"JavaScript, React",Health Insurance,3.39,103373.4528
+Meta,DevOps Engineer,Education,Remote,Full-time,Entry,Hybrid,184957.62,EUR,9,1,"JavaScript, React",Flexible Hours,3.04,199754.2296
+Meta,DevOps Engineer,Media,Chicago,Contract,Lead,Hybrid,174769.65,GBP,3.8,8,"Java, Spring",Remote Stipend,4.12,221957.4555
+Tesla,Data Scientist,Tech,San Francisco,Contract,Senior,Hybrid,146350.23,GBP,1,5,"C#, .NET",Flexible Hours,4.31,185864.7921
+Meta,DevOps Engineer,Media,Chicago,Contract,Mid,Remote,117939.91,EUR,13.5,10,"R, Tableau",Flexible Hours,3.4,127375.1028
+Google,DevOps Engineer,Education,Austin,Contract,Lead,Hybrid,96006.74,USD,8.7,10,"JavaScript, React",Flexible Hours,3.63,96006.74
+Apple,DevOps Engineer,Retail,Chicago,Internship,Senior,Onsite,81033.12,EUR,12.6,9,"JavaScript, React",Flexible Hours,0.49,87515.7696
+Amazon,DevOps Engineer,Healthcare,Chicago,Part-time,Senior,Onsite,45180.97,INR,3.3,5,"R, Tableau",Flexible Hours,1.86,542.17164
+IBM,Product Manager,Education,Boston,Full-time,Lead,Remote,177286.87,AUD,8.7,10,"Python, SQL",Gym Membership,4.45,115236.4655
+Salesforce,Data Analyst,Media,Seattle,Contract,Lead,Remote,178044.35,EUR,2.1,4,"Java, Spring",Gym Membership,4.94,192287.898
+Adobe,Software Engineer,Healthcare,Boston,Part-time,Entry,Hybrid,86547.01,EUR,4.7,1,"Python, SQL",Gym Membership,1.37,93470.7708
+Amazon,Data Scientist,Finance,Seattle,Full-time,Mid,Onsite,103730.94,GBP,6.1,8,"R, Tableau",Stock Options,0.19,131738.2938
+Apple,DevOps Engineer,Healthcare,San Francisco,Contract,Mid,Remote,145047.18,EUR,3.4,6,"Java, Spring",Health Insurance,0.51,156650.9544
+Salesforce,Data Scientist,Healthcare,New York,Full-time,Entry,Hybrid,191238.77,GBP,10.9,10,"Go, Kubernetes",Flexible Hours,2.17,242873.2379
+Amazon,Product Manager,Education,Austin,Part-time,Mid,Hybrid,33251.2,EUR,10.9,3,"JavaScript, React",Stock Options,2.95,35911.296
+Amazon,Data Analyst,Healthcare,Chicago,Full-time,Lead,Onsite,73484.16,AUD,9.3,10,"Python, SQL",Stock Options,3.27,47764.704
+Google,Data Analyst,Media,San Francisco,Internship,Lead,Hybrid,51011.16,INR,7.1,3,"JavaScript, React",Stock Options,1.51,612.13392
+Microsoft,DevOps Engineer,Retail,Austin,Part-time,Lead,Remote,116969.41,AUD,1.8,2,"Python, SQL",Gym Membership,0.99,76030.1165
+Apple,Product Manager,Retail,New York,Contract,Lead,Hybrid,57263.51,AUD,7.4,4,"C#, .NET",Gym Membership,1.65,37221.2815
+Google,Data Analyst,Media,San Francisco,Full-time,Lead,Remote,191405.82,AUD,1.1,2,"Java, Spring",Health Insurance,2.28,124413.783
+Meta,Product Manager,Education,San Francisco,Full-time,Mid,Remote,174882.28,INR,12,6,"R, Tableau",Stock Options,0.47,2098.58736
+Google,Data Analyst,Finance,Chicago,Part-time,Senior,Hybrid,182069.69,AUD,4,2,"Java, Spring",Flexible Hours,0.91,118345.2985
+Tesla,UX Designer,Education,Austin,Internship,Lead,Hybrid,140303.9,EUR,1.7,1,"JavaScript, React",Stock Options,2.08,151528.212
+IBM,UX Designer,Retail,Chicago,Internship,Mid,Onsite,94557.63,INR,9.2,3,"R, Tableau",Gym Membership,0.56,1134.69156
+Tesla,UX Designer,Tech,San Francisco,Contract,Senior,Remote,149776.59,AUD,11.5,10,"C#, .NET",Remote Stipend,1.12,97354.7835
+Netflix,Data Scientist,Retail,Chicago,Full-time,Lead,Onsite,153530.83,GBP,5.2,7,"JavaScript, React",Remote Stipend,4.46,194984.1541
+IBM,Data Analyst,Tech,Chicago,Part-time,Lead,Hybrid,177800.66,USD,11.3,6,"JavaScript, React",Flexible Hours,4.85,177800.66
+Google,Data Scientist,Finance,Remote,Internship,Lead,Remote,43401.2,GBP,12,8,"Python, SQL",Gym Membership,2.24,55119.524
+Microsoft,UX Designer,Media,Chicago,Full-time,Entry,Hybrid,100097.55,AUD,8.2,2,"Go, Kubernetes",Remote Stipend,3.19,65063.4075
+Salesforce,Data Scientist,Finance,Chicago,Internship,Senior,Hybrid,170302.87,EUR,12.7,6,"Go, Kubernetes",Remote Stipend,3,183927.0996
+Netflix,DevOps Engineer,Education,San Francisco,Full-time,Mid,Remote,88030.71,INR,8.2,6,"C#, .NET",Stock Options,0.23,1056.36852
+Amazon,UX Designer,Finance,Boston,Internship,Entry,Hybrid,133844.8,EUR,1.8,7,"JavaScript, React",Gym Membership,4.12,144552.384
+Apple,DevOps Engineer,Healthcare,San Francisco,Internship,Entry,Onsite,172369.26,AUD,1.8,8,"R, Tableau",Remote Stipend,4.78,112040.019
+Amazon,UX Designer,Tech,Remote,Full-time,Lead,Onsite,112098.43,AUD,11.7,3,"C#, .NET",Remote Stipend,0.87,72863.9795
+Amazon,Data Analyst,Education,Chicago,Contract,Lead,Hybrid,196515.13,EUR,4.1,6,"Java, Spring",Gym Membership,4.02,212236.3404
+Amazon,UX Designer,Retail,Chicago,Contract,Senior,Onsite,155259.17,AUD,9.5,4,"JavaScript, React",Remote Stipend,3.57,100918.4605
+Netflix,DevOps Engineer,Finance,Chicago,Part-time,Senior,Onsite,49618.89,INR,8.4,10,"Go, Kubernetes",Gym Membership,3.37,595.42668
+Salesforce,Product Manager,Education,Boston,Full-time,Entry,Remote,94747.95,USD,10.1,4,"Java, Spring",Health Insurance,4.92,94747.95
+Meta,Software Engineer,Tech,Chicago,Contract,Mid,Onsite,35492.09,GBP,1.5,9,"JavaScript, React",Remote Stipend,1.94,45074.9543
+Salesforce,DevOps Engineer,Healthcare,Chicago,Full-time,Lead,Hybrid,100816.26,INR,14.5,1,"Python, SQL",Flexible Hours,1.02,1209.79512
+Adobe,Software Engineer,Media,Chicago,Contract,Mid,Onsite,193929.27,INR,6.7,2,"JavaScript, React",Health Insurance,3.68,2327.15124
+Microsoft,UX Designer,Tech,Seattle,Contract,Senior,Remote,57357.9,INR,0.1,8,"C#, .NET",Health Insurance,0.2,688.2948
+Netflix,Data Scientist,Tech,Boston,Contract,Lead,Onsite,123527.23,USD,11.8,6,"Go, Kubernetes",Health Insurance,4.78,123527.23
+Salesforce,Data Analyst,Retail,New York,Internship,Lead,Remote,89398.5,EUR,10,6,"Java, Spring",Flexible Hours,1.09,96550.38
+IBM,Data Scientist,Education,Remote,Full-time,Entry,Onsite,88821.24,EUR,13.6,10,"Go, Kubernetes",Health Insurance,4.79,95926.9392
+Netflix,UX Designer,Tech,Seattle,Contract,Senior,Remote,184927.11,INR,7.7,9,"R, Tableau",Gym Membership,0.22,2219.12532
+Apple,Product Manager,Retail,San Francisco,Full-time,Mid,Onsite,120644.99,USD,3.2,4,"C#, .NET",Gym Membership,4.18,120644.99
+Apple,Data Scientist,Media,Chicago,Internship,Entry,Onsite,146627.4,USD,6.9,6,"Python, SQL",Stock Options,0.37,146627.4
+Amazon,Product Manager,Retail,San Francisco,Part-time,Senior,Hybrid,95965.54,GBP,6.5,1,"R, Tableau",Stock Options,2.67,121876.2358
+IBM,Data Analyst,Media,Remote,Full-time,Entry,Hybrid,187768.12,USD,4.3,5,"Go, Kubernetes",Stock Options,1.41,187768.12
+Adobe,UX Designer,Education,Boston,Full-time,Lead,Remote,120689.52,EUR,11.2,9,"Java, Spring",Health Insurance,1.49,130344.6816
+Netflix,Data Analyst,Retail,Boston,Part-time,Entry,Remote,30855.07,AUD,5.9,9,"Python, SQL",Flexible Hours,1.05,20055.7955
+Netflix,Software Engineer,Education,Chicago,Part-time,Mid,Remote,67533.95,INR,2.9,3,"C#, .NET",Remote Stipend,4.26,810.4074
+Salesforce,UX Designer,Media,Remote,Full-time,Senior,Onsite,41451.67,USD,3,10,"R, Tableau",Flexible Hours,1.79,41451.67
+Apple,Data Analyst,Healthcare,Remote,Full-time,Mid,Hybrid,112596.41,INR,9.2,5,"C#, .NET",Remote Stipend,0.76,1351.15692
+IBM,Product Manager,Healthcare,Seattle,Part-time,Entry,Hybrid,71849.77,EUR,10.7,7,"Java, Spring",Flexible Hours,0.67,77597.7516
+Netflix,UX Designer,Education,Seattle,Contract,Senior,Hybrid,123784.21,EUR,9.7,2,"Java, Spring",Health Insurance,4.46,133686.9468
+Apple,Product Manager,Media,Chicago,Full-time,Entry,Remote,174429.84,USD,12.2,10,"R, Tableau",Remote Stipend,1.06,174429.84
+Google,Data Scientist,Healthcare,Remote,Internship,Mid,Hybrid,96724.72,AUD,11,5,"JavaScript, React",Gym Membership,2.51,62871.068
+Microsoft,UX Designer,Healthcare,Remote,Full-time,Mid,Onsite,146307.48,AUD,2.1,3,"JavaScript, React",Remote Stipend,4.74,95099.862
+Amazon,DevOps Engineer,Media,Seattle,Contract,Entry,Remote,159450.3,EUR,0.9,6,"JavaScript, React",Stock Options,3.34,172206.324
+Salesforce,Product Manager,Education,Seattle,Internship,Entry,Remote,196700.26,INR,1.5,9,"C#, .NET",Flexible Hours,4.17,2360.40312
+Meta,Data Scientist,Retail,Remote,Part-time,Lead,Onsite,94348.15,AUD,9.8,2,"Go, Kubernetes",Flexible Hours,1.88,61326.2975
+Apple,Data Scientist,Education,Austin,Contract,Lead,Hybrid,180819.23,USD,7.5,3,"R, Tableau",Health Insurance,1.15,180819.23
+Salesforce,DevOps Engineer,Healthcare,New York,Part-time,Mid,Remote,91577.9,USD,9.9,7,"Java, Spring",Stock Options,2.41,91577.9
+Adobe,UX Designer,Finance,Remote,Part-time,Lead,Remote,71423.95,EUR,8.6,3,"JavaScript, React",Remote Stipend,0.2,77137.866
+IBM,Software Engineer,Tech,New York,Contract,Mid,Onsite,192900.52,AUD,14.5,1,"C#, .NET",Flexible Hours,4.74,125385.338
+Apple,UX Designer,Retail,Seattle,Internship,Mid,Remote,171161.81,AUD,2.1,10,"JavaScript, React",Remote Stipend,3.3,111255.1765
+Meta,Software Engineer,Media,Chicago,Contract,Lead,Onsite,130401.32,EUR,5.7,3,"Python, SQL",Stock Options,1.01,140833.4256
+Salesforce,DevOps Engineer,Education,Boston,Part-time,Entry,Remote,110897.76,AUD,9,9,"Go, Kubernetes",Stock Options,0.47,72083.544
+Amazon,Data Scientist,Retail,Boston,Full-time,Lead,Onsite,101516.28,USD,10.5,7,"JavaScript, React",Gym Membership,3.95,101516.28
+Tesla,Product Manager,Retail,Boston,Full-time,Lead,Remote,73268.06,EUR,13.7,2,"Java, Spring",Remote Stipend,4.38,79129.5048
+Tesla,Product Manager,Finance,San Francisco,Full-time,Entry,Onsite,31222.99,EUR,10.3,6,"R, Tableau",Flexible Hours,0.53,33720.8292
+Tesla,DevOps Engineer,Retail,Austin,Contract,Lead,Onsite,92159.5,INR,14.9,7,"JavaScript, React",Gym Membership,2.76,1105.914
+Salesforce,UX Designer,Finance,Austin,Internship,Senior,Hybrid,128200.7,GBP,11,2,"C#, .NET",Health Insurance,2.23,162814.889
+Amazon,Data Analyst,Finance,Remote,Internship,Senior,Onsite,134384.31,USD,2.4,1,"Python, SQL",Health Insurance,2.36,134384.31
+IBM,UX Designer,Tech,San Francisco,Contract,Mid,Hybrid,43606.76,USD,10.9,7,"Go, Kubernetes",Remote Stipend,1.43,43606.76
+IBM,Data Analyst,Finance,Chicago,Internship,Lead,Remote,64290.23,AUD,4.3,1,"Go, Kubernetes",Remote Stipend,2.58,41788.6495
+Apple,Data Scientist,Finance,Chicago,Full-time,Senior,Remote,141353.25,EUR,1.3,5,"R, Tableau",Flexible Hours,3.35,152661.51
+Tesla,Data Scientist,Finance,Remote,Full-time,Entry,Remote,123430.75,AUD,13.7,6,"Java, Spring",Flexible Hours,1.13,80229.9875
+Apple,UX Designer,Education,Remote,Full-time,Senior,Remote,99212.89,USD,8.4,9,"Java, Spring",Flexible Hours,4.74,99212.89
+Salesforce,Product Manager,Retail,Boston,Contract,Lead,Hybrid,125738.66,EUR,11.4,8,"C#, .NET",Gym Membership,4.48,135797.7528
+Google,UX Designer,Tech,Austin,Full-time,Lead,Onsite,164071.52,EUR,10.2,4,"Java, Spring",Gym Membership,4.78,177197.2416
+Salesforce,Data Scientist,Tech,Chicago,Contract,Mid,Hybrid,45811.6,INR,1.1,3,"R, Tableau",Flexible Hours,1.77,549.7392
+IBM,Product Manager,Finance,Chicago,Part-time,Lead,Onsite,63943.31,EUR,13.1,4,"JavaScript, React",Health Insurance,4.17,69058.7748
+IBM,Product Manager,Finance,Boston,Full-time,Entry,Remote,144888.06,GBP,9.2,9,"Python, SQL",Gym Membership,1.86,184007.8362
+Netflix,UX Designer,Retail,Boston,Contract,Lead,Remote,197347.1,AUD,4.2,4,"Go, Kubernetes",Health Insurance,0.27,128275.615
+Tesla,UX Designer,Retail,San Francisco,Contract,Lead,Onsite,161903.67,GBP,14.6,9,"R, Tableau",Flexible Hours,3.45,205617.6609
+Google,DevOps Engineer,Finance,Seattle,Full-time,Senior,Hybrid,134172.28,INR,2.8,5,"JavaScript, React",Flexible Hours,2.36,1610.06736
+IBM,Product Manager,Healthcare,New York,Internship,Lead,Remote,101245.8,INR,5.5,7,"Java, Spring",Gym Membership,0.9,1214.9496
+Amazon,Data Scientist,Media,New York,Full-time,Senior,Remote,124407.81,GBP,2.9,3,"R, Tableau",Stock Options,0.88,157997.9187
+Adobe,Software Engineer,Media,Remote,Contract,Lead,Hybrid,72665.59,AUD,0.7,2,"C#, .NET",Health Insurance,0.3,47232.6335
+Meta,UX Designer,Media,San Francisco,Internship,Senior,Hybrid,91363.54,AUD,8.4,5,"Java, Spring",Stock Options,2.06,59386.301
+Netflix,DevOps Engineer,Retail,New York,Part-time,Senior,Hybrid,85265.35,AUD,7.3,8,"Python, SQL",Gym Membership,3.07,55422.4775
+Adobe,DevOps Engineer,Finance,Boston,Part-time,Senior,Hybrid,137316.48,AUD,6.1,2,"Python, SQL",Health Insurance,1.72,89255.712
+Netflix,Product Manager,Media,Austin,Contract,Lead,Hybrid,180907.61,INR,11.2,9,"R, Tableau",Gym Membership,0.84,2170.89132
+Google,Software Engineer,Media,New York,Contract,Entry,Remote,58374.78,USD,1.4,8,"Go, Kubernetes",Stock Options,0.13,58374.78
+Tesla,Data Scientist,Tech,San Francisco,Contract,Mid,Remote,141321.55,GBP,4.6,4,"C#, .NET",Flexible Hours,2.22,179478.3685
+Amazon,Software Engineer,Retail,Boston,Part-time,Entry,Remote,142803.35,INR,13,8,"Go, Kubernetes",Flexible Hours,2.74,1713.6402
+Amazon,DevOps Engineer,Retail,New York,Internship,Lead,Onsite,138763.71,AUD,4.6,6,"R, Tableau",Remote Stipend,1.14,90196.4115
+Microsoft,UX Designer,Healthcare,Austin,Internship,Senior,Remote,81607.4,USD,7.8,3,"Java, Spring",Flexible Hours,2.35,81607.4
+Google,DevOps Engineer,Education,Boston,Internship,Senior,Remote,160197.76,INR,9,1,"Go, Kubernetes",Flexible Hours,0.94,1922.37312
+Salesforce,UX Designer,Education,New York,Part-time,Lead,Hybrid,67500.71,USD,6.3,4,"Go, Kubernetes",Remote Stipend,4.04,67500.71
+Meta,Product Manager,Media,Chicago,Contract,Lead,Remote,175091.94,EUR,2,2,"C#, .NET",Gym Membership,3.09,189099.2952
+Meta,DevOps Engineer,Retail,Seattle,Part-time,Senior,Remote,55865.38,AUD,0.3,2,"Java, Spring",Flexible Hours,0.63,36312.497
+Adobe,DevOps Engineer,Tech,New York,Full-time,Mid,Remote,113908.52,INR,6.3,8,"Java, Spring",Gym Membership,3.48,1366.90224
+Google,Product Manager,Tech,Boston,Part-time,Entry,Hybrid,161860.99,USD,8.1,3,"JavaScript, React",Flexible Hours,4.09,161860.99
+Google,Data Analyst,Media,New York,Internship,Lead,Remote,155395.23,USD,3,2,"Go, Kubernetes",Health Insurance,2.36,155395.23
+Meta,Product Manager,Finance,Chicago,Full-time,Entry,Hybrid,111809.03,INR,3,1,"C#, .NET",Health Insurance,4.87,1341.70836
+Apple,DevOps Engineer,Education,Austin,Full-time,Mid,Hybrid,129398.47,GBP,11.8,1,"Python, SQL",Remote Stipend,3.92,164336.0569
+Adobe,DevOps Engineer,Retail,New York,Contract,Entry,Remote,56808.74,USD,10.3,6,"C#, .NET",Stock Options,0.3,56808.74
+Amazon,DevOps Engineer,Retail,Boston,Full-time,Mid,Hybrid,69554.69,AUD,11.8,6,"R, Tableau",Health Insurance,0.11,45210.5485
+Tesla,Product Manager,Media,New York,Contract,Entry,Hybrid,150126.42,AUD,4.4,8,"JavaScript, React",Remote Stipend,0.93,97582.173
+Netflix,Product Manager,Media,Seattle,Contract,Mid,Remote,120293.36,GBP,4.4,5,"Go, Kubernetes",Flexible Hours,2.27,152772.5672
+Salesforce,UX Designer,Media,New York,Full-time,Senior,Onsite,70593.71,USD,9.9,9,"R, Tableau",Health Insurance,2.62,70593.71
+Adobe,Data Scientist,Finance,Remote,Contract,Senior,Hybrid,138953.67,USD,1.4,2,"Python, SQL",Health Insurance,0.89,138953.67
+Google,Software Engineer,Tech,Seattle,Part-time,Entry,Remote,127072.07,GBP,9.9,9,"Go, Kubernetes",Remote Stipend,1.28,161381.5289
+Netflix,Software Engineer,Retail,Chicago,Full-time,Entry,Remote,141477.39,USD,7,1,"Java, Spring",Remote Stipend,3.72,141477.39
+Tesla,Product Manager,Media,San Francisco,Contract,Entry,Onsite,41965.98,INR,1.2,4,"Go, Kubernetes",Stock Options,0.51,503.59176
+Apple,Data Scientist,Education,New York,Part-time,Mid,Onsite,136305.26,EUR,8.4,9,"R, Tableau",Stock Options,3.83,147209.6808
+IBM,Product Manager,Media,Seattle,Internship,Entry,Remote,164718.47,AUD,6,6,"C#, .NET",Health Insurance,2.67,107067.0055
+IBM,UX Designer,Healthcare,Austin,Contract,Senior,Hybrid,159911.34,GBP,12.4,6,"Go, Kubernetes",Health Insurance,2.82,203087.4018
+Apple,UX Designer,Retail,Chicago,Contract,Senior,Hybrid,106074.96,GBP,0,1,"Java, Spring",Remote Stipend,0.08,134715.1992
+Amazon,Product Manager,Tech,Austin,Part-time,Mid,Hybrid,33689.23,INR,13.8,9,"Go, Kubernetes",Remote Stipend,4.63,404.27076
+Amazon,Data Analyst,Tech,Seattle,Contract,Mid,Remote,75047.99,AUD,3.7,5,"Java, Spring",Stock Options,2.85,48781.1935
+IBM,Software Engineer,Media,San Francisco,Contract,Lead,Remote,113006.99,AUD,12.3,2,"Go, Kubernetes",Flexible Hours,0.19,73454.5435
+IBM,UX Designer,Tech,Boston,Full-time,Senior,Hybrid,179564.73,GBP,6.2,2,"JavaScript, React",Remote Stipend,4.64,228047.2071
+Tesla,Data Analyst,Healthcare,Remote,Full-time,Senior,Onsite,126035.19,INR,7.5,4,"JavaScript, React",Stock Options,3.37,1512.42228
+Tesla,UX Designer,Retail,Remote,Full-time,Mid,Hybrid,79263.11,GBP,2.2,6,"Python, SQL",Gym Membership,2.86,100664.1497
+Google,Data Scientist,Education,Austin,Full-time,Lead,Onsite,103863.49,EUR,11.4,8,"Go, Kubernetes",Health Insurance,2.44,112172.5692
+IBM,Software Engineer,Retail,Remote,Part-time,Mid,Remote,75263.71,GBP,4.9,10,"Python, SQL",Stock Options,3.36,95584.9117
+Tesla,Product Manager,Healthcare,New York,Contract,Senior,Onsite,141419.68,INR,2.5,6,"Go, Kubernetes",Gym Membership,3.12,1697.03616
+Adobe,Data Analyst,Finance,New York,Contract,Mid,Onsite,174969.9,USD,11.1,4,"Go, Kubernetes",Health Insurance,4.34,174969.9
+Meta,Data Analyst,Healthcare,Chicago,Full-time,Senior,Hybrid,110102.35,INR,3.1,9,"JavaScript, React",Health Insurance,2.73,1321.2282
+Meta,Data Scientist,Education,Remote,Part-time,Entry,Hybrid,129110.84,AUD,0.7,3,"Python, SQL",Flexible Hours,1,83922.046
+IBM,Product Manager,Tech,Seattle,Full-time,Entry,Hybrid,142263.38,INR,13,1,"Java, Spring",Gym Membership,1.16,1707.16056
+Tesla,Data Scientist,Media,San Francisco,Contract,Lead,Onsite,120365.31,EUR,3,8,"Go, Kubernetes",Stock Options,0.2,129994.5348
+Salesforce,Product Manager,Healthcare,Seattle,Internship,Mid,Remote,88952.58,INR,5.3,5,"JavaScript, React",Remote Stipend,1.38,1067.43096
+Google,DevOps Engineer,Healthcare,Seattle,Full-time,Senior,Remote,55790.39,GBP,9.9,2,"C#, .NET",Gym Membership,2.6,70853.7953
+IBM,DevOps Engineer,Media,New York,Internship,Mid,Onsite,55967.36,INR,13.6,6,"R, Tableau",Remote Stipend,0.66,671.60832
+Amazon,Data Scientist,Retail,Chicago,Part-time,Mid,Hybrid,147050.46,AUD,13.6,7,"JavaScript, React",Remote Stipend,4.59,95582.799
+Netflix,Data Analyst,Retail,Remote,Full-time,Mid,Hybrid,172718.83,EUR,10.9,6,"R, Tableau",Gym Membership,1.52,186536.3364
+Meta,Software Engineer,Finance,San Francisco,Part-time,Mid,Remote,159616.07,AUD,9.3,10,"Go, Kubernetes",Remote Stipend,1.15,103750.4455
+Apple,Software Engineer,Media,San Francisco,Contract,Entry,Onsite,162570.46,EUR,7.5,10,"R, Tableau",Flexible Hours,0.92,175576.0968
+Tesla,UX Designer,Education,New York,Part-time,Mid,Remote,35479.02,USD,13.9,7,"JavaScript, React",Health Insurance,3.79,35479.02
+Microsoft,Software Engineer,Education,Boston,Internship,Senior,Hybrid,180889.78,GBP,6.1,1,"Go, Kubernetes",Gym Membership,3.6,229730.0206
+Tesla,Data Scientist,Media,Remote,Full-time,Entry,Hybrid,107673.07,USD,13.2,4,"Go, Kubernetes",Remote Stipend,1.98,107673.07
+Google,Data Scientist,Education,Remote,Full-time,Mid,Hybrid,104724.16,INR,11.6,5,"R, Tableau",Health Insurance,2.11,1256.68992
+IBM,Data Analyst,Media,Remote,Part-time,Lead,Onsite,106788.67,AUD,1.7,10,"C#, .NET",Remote Stipend,0.68,69412.6355
+Tesla,Product Manager,Education,San Francisco,Part-time,Lead,Onsite,182424.98,EUR,13.2,2,"Java, Spring",Flexible Hours,3.46,197018.9784
+Amazon,DevOps Engineer,Media,San Francisco,Full-time,Entry,Onsite,106397.73,INR,1.3,7,"C#, .NET",Remote Stipend,3.06,1276.77276
+Amazon,UX Designer,Retail,Seattle,Full-time,Mid,Hybrid,126133.57,EUR,2.4,3,"JavaScript, React",Stock Options,2.1,136224.2556
+Meta,DevOps Engineer,Education,Austin,Part-time,Entry,Remote,193273.76,USD,9.3,5,"Python, SQL",Gym Membership,2.49,193273.76
+Adobe,Data Scientist,Tech,Remote,Internship,Mid,Remote,130106.6,GBP,6.8,8,"Python, SQL",Remote Stipend,3,165235.382
+Apple,Data Scientist,Healthcare,Remote,Part-time,Entry,Remote,55203.55,INR,0.6,1,"C#, .NET",Remote Stipend,4.19,662.4426
+Meta,Product Manager,Tech,San Francisco,Full-time,Lead,Remote,57426.99,INR,9.2,10,"Go, Kubernetes",Remote Stipend,0.89,689.12388
+Adobe,DevOps Engineer,Retail,Austin,Full-time,Entry,Hybrid,84879.71,GBP,12.3,7,"Go, Kubernetes",Stock Options,1.46,107797.2317
+Amazon,Data Analyst,Media,Boston,Contract,Senior,Onsite,100338.84,EUR,10.4,10,"Python, SQL",Stock Options,2.86,108365.9472
+Salesforce,Data Analyst,Education,Chicago,Contract,Lead,Onsite,174125.65,INR,7.9,10,"Java, Spring",Health Insurance,3.07,2089.5078
+Adobe,Data Scientist,Media,Chicago,Internship,Lead,Remote,180222.83,EUR,10.6,4,"Python, SQL",Stock Options,0.12,194640.6564
+Microsoft,DevOps Engineer,Finance,Boston,Internship,Lead,Remote,86744.68,AUD,12.1,4,"Python, SQL",Health Insurance,3.45,56384.042
+Meta,Data Analyst,Healthcare,Austin,Contract,Entry,Remote,146592.08,INR,5.9,10,"Go, Kubernetes",Stock Options,4.16,1759.10496
+Apple,Product Manager,Healthcare,Chicago,Internship,Lead,Remote,139760.88,GBP,2.3,8,"Go, Kubernetes",Flexible Hours,2.31,177496.3176
+Tesla,DevOps Engineer,Tech,Boston,Contract,Senior,Onsite,121100.53,EUR,8.7,6,"Java, Spring",Stock Options,4.85,130788.5724
+Meta,Data Analyst,Healthcare,Seattle,Part-time,Lead,Remote,131182.62,INR,10.6,6,"C#, .NET",Stock Options,1.36,1574.19144
+Microsoft,UX Designer,Finance,Austin,Internship,Senior,Remote,119267.07,EUR,1.7,1,"JavaScript, React",Stock Options,2.22,128808.4356
+Google,UX Designer,Retail,New York,Part-time,Senior,Hybrid,154514.98,AUD,4.7,6,"JavaScript, React",Stock Options,4.11,100434.737
+Salesforce,DevOps Engineer,Finance,New York,Full-time,Lead,Hybrid,151325.16,AUD,1.7,5,"Python, SQL",Remote Stipend,4.36,98361.354
+Netflix,UX Designer,Tech,San Francisco,Contract,Entry,Onsite,158943.95,EUR,4.8,4,"Java, Spring",Flexible Hours,2.66,171659.466
+Adobe,DevOps Engineer,Tech,Austin,Part-time,Mid,Hybrid,49458.27,AUD,8.4,2,"JavaScript, React",Remote Stipend,1.75,32147.8755
+Netflix,Product Manager,Finance,Chicago,Contract,Mid,Remote,42111.29,AUD,13.4,9,"R, Tableau",Stock Options,0.65,27372.3385
+Adobe,DevOps Engineer,Tech,San Francisco,Internship,Entry,Remote,102499.18,EUR,10.6,10,"C#, .NET",Gym Membership,3.08,110699.1144
+Meta,Product Manager,Finance,Chicago,Full-time,Lead,Onsite,52405.2,GBP,1.5,5,"C#, .NET",Gym Membership,2.35,66554.604
+Apple,Software Engineer,Retail,Austin,Contract,Lead,Remote,148934.49,INR,11.8,6,"R, Tableau",Gym Membership,0.15,1787.21388
+Adobe,Data Analyst,Healthcare,Seattle,Internship,Mid,Hybrid,160550.06,AUD,8.6,9,"Python, SQL",Gym Membership,4.09,104357.539
+Microsoft,Product Manager,Retail,Chicago,Full-time,Senior,Onsite,108365.72,AUD,6.2,10,"JavaScript, React",Remote Stipend,0.8,70437.718
+Adobe,UX Designer,Tech,Austin,Part-time,Lead,Hybrid,126425.9,INR,8.2,4,"JavaScript, React",Stock Options,3.7,1517.1108
+IBM,UX Designer,Tech,Remote,Internship,Senior,Onsite,46601.16,GBP,2.6,7,"Python, SQL",Remote Stipend,0.54,59183.4732
+IBM,UX Designer,Healthcare,Seattle,Full-time,Entry,Remote,168895.71,AUD,13.5,1,"JavaScript, React",Health Insurance,2.26,109782.2115
+Meta,UX Designer,Retail,Remote,Internship,Mid,Remote,145857.85,INR,4.5,5,"R, Tableau",Flexible Hours,4.95,1750.2942
+IBM,Data Analyst,Retail,Remote,Internship,Mid,Hybrid,40609.79,AUD,14.5,1,"C#, .NET",Remote Stipend,4.1,26396.3635
+Netflix,Data Analyst,Healthcare,Boston,Full-time,Mid,Hybrid,149377.72,GBP,9.4,7,"R, Tableau",Gym Membership,2.18,189709.7044
+Apple,DevOps Engineer,Finance,Seattle,Part-time,Mid,Onsite,95381.16,INR,12.6,3,"Java, Spring",Health Insurance,0.67,1144.57392
+Microsoft,DevOps Engineer,Tech,New York,Internship,Lead,Remote,44392.79,GBP,12.9,10,"R, Tableau",Remote Stipend,0.9,56378.8433
+Salesforce,UX Designer,Retail,Boston,Internship,Lead,Hybrid,68375.96,GBP,9.1,10,"R, Tableau",Health Insurance,3.56,86837.4692
+Meta,UX Designer,Retail,Remote,Contract,Entry,Remote,126585.43,INR,1.7,8,"C#, .NET",Stock Options,0.71,1519.02516
+Salesforce,Product Manager,Education,Remote,Full-time,Entry,Remote,110316.77,USD,10.3,9,"Go, Kubernetes",Flexible Hours,3.07,110316.77
+Netflix,Data Scientist,Tech,Seattle,Internship,Lead,Onsite,154748.47,GBP,5.3,5,"Java, Spring",Health Insurance,0.18,196530.5569
+IBM,DevOps Engineer,Healthcare,Chicago,Contract,Entry,Onsite,110437.29,EUR,8.6,5,"C#, .NET",Remote Stipend,0.14,119272.2732
+Adobe,Data Analyst,Finance,Remote,Full-time,Senior,Hybrid,52531.59,INR,4.1,5,"Python, SQL",Stock Options,3.02,630.37908
+IBM,DevOps Engineer,Finance,Chicago,Internship,Senior,Remote,74412.94,EUR,7.3,9,"Python, SQL",Flexible Hours,4.92,80365.9752
+Amazon,Data Scientist,Finance,Boston,Internship,Lead,Hybrid,70451.06,GBP,10.9,3,"JavaScript, React",Remote Stipend,3.67,89472.8462
+Netflix,Data Analyst,Media,Austin,Full-time,Entry,Remote,108882.54,GBP,4.5,9,"JavaScript, React",Gym Membership,3.42,138280.8258
+Tesla,UX Designer,Healthcare,New York,Internship,Entry,Hybrid,187627.83,GBP,5.7,6,"Go, Kubernetes",Stock Options,0.49,238287.3441
+Salesforce,DevOps Engineer,Healthcare,Boston,Internship,Senior,Hybrid,75955.44,USD,3.8,10,"R, Tableau",Gym Membership,3.87,75955.44
+Apple,DevOps Engineer,Media,Remote,Part-time,Senior,Onsite,147347.32,EUR,4.7,1,"C#, .NET",Stock Options,4.16,159135.1056
+Google,UX Designer,Tech,Remote,Full-time,Lead,Hybrid,67300.78,INR,3.8,1,"Python, SQL",Remote Stipend,0.46,807.60936
+IBM,DevOps Engineer,Finance,Remote,Full-time,Entry,Remote,175594.94,EUR,5.6,10,"JavaScript, React",Stock Options,3.48,189642.5352
+Meta,Product Manager,Education,Chicago,Full-time,Lead,Hybrid,160791.05,INR,3.9,2,"Java, Spring",Stock Options,1.91,1929.4926
+Netflix,Data Analyst,Healthcare,Boston,Contract,Mid,Hybrid,41797.74,EUR,9.2,3,"C#, .NET",Gym Membership,0.54,45141.5592
+Salesforce,UX Designer,Finance,Remote,Full-time,Lead,Onsite,74029.36,USD,1.1,10,"C#, .NET",Flexible Hours,3.89,74029.36
+Google,UX Designer,Finance,Chicago,Full-time,Entry,Onsite,96382.25,EUR,10.5,7,"Go, Kubernetes",Stock Options,2.58,104092.83
+Adobe,UX Designer,Education,Seattle,Full-time,Mid,Remote,95352.06,GBP,1.8,9,"Java, Spring",Flexible Hours,3.41,121097.1162
+Tesla,Data Analyst,Media,Chicago,Full-time,Senior,Onsite,175068.15,INR,1.2,8,"Java, Spring",Health Insurance,0.88,2100.8178
+Google,UX Designer,Media,New York,Contract,Lead,Remote,137204.9,INR,7.3,8,"C#, .NET",Health Insurance,0.7,1646.4588
+Apple,Data Analyst,Media,Remote,Part-time,Lead,Hybrid,40708.75,AUD,9.7,8,"Go, Kubernetes",Gym Membership,4.83,26460.6875
+Google,Data Analyst,Healthcare,San Francisco,Contract,Entry,Hybrid,50091.81,AUD,6.9,9,"JavaScript, React",Remote Stipend,1.16,32559.6765
+Microsoft,Data Analyst,Media,New York,Internship,Entry,Hybrid,184220.41,AUD,0.7,3,"Python, SQL",Health Insurance,3.16,119743.2665
+Meta,Data Analyst,Education,Remote,Part-time,Entry,Remote,49410.55,AUD,12,4,"Python, SQL",Health Insurance,2.13,32116.8575
+Tesla,Product Manager,Tech,Chicago,Part-time,Senior,Remote,159918.74,AUD,2.6,2,"Python, SQL",Flexible Hours,0.71,103947.181
+Tesla,Software Engineer,Media,Austin,Part-time,Lead,Remote,187364.84,USD,2,10,"R, Tableau",Health Insurance,0.08,187364.84
+Adobe,Data Analyst,Tech,San Francisco,Part-time,Entry,Onsite,140798.48,INR,6.2,8,"C#, .NET",Health Insurance,1.03,1689.58176
+Meta,Data Scientist,Education,Seattle,Part-time,Mid,Onsite,147584.51,AUD,2.7,8,"Go, Kubernetes",Stock Options,3.14,95929.9315
+Meta,Product Manager,Education,San Francisco,Part-time,Mid,Remote,197722.6,USD,9.3,9,"Go, Kubernetes",Health Insurance,2.32,197722.6
+Apple,Product Manager,Tech,New York,Full-time,Mid,Onsite,173442.89,GBP,7.5,3,"C#, .NET",Stock Options,0.27,220272.4703
+Netflix,Product Manager,Finance,Seattle,Contract,Senior,Onsite,166876.12,GBP,0.6,1,"Go, Kubernetes",Health Insurance,0.79,211932.6724
+Google,UX Designer,Retail,San Francisco,Full-time,Mid,Onsite,105619.55,AUD,4.9,4,"C#, .NET",Flexible Hours,1.15,68652.7075
+Microsoft,Product Manager,Finance,San Francisco,Part-time,Lead,Remote,93840.51,EUR,1.1,10,"R, Tableau",Stock Options,4.45,101347.7508
+Amazon,Software Engineer,Retail,Seattle,Part-time,Lead,Hybrid,53188.78,EUR,9.5,5,"JavaScript, React",Flexible Hours,0.64,57443.8824
+IBM,Data Analyst,Healthcare,New York,Full-time,Lead,Hybrid,101098.05,INR,3.3,5,"Go, Kubernetes",Health Insurance,3.95,1213.1766
+IBM,Software Engineer,Retail,Remote,Part-time,Entry,Hybrid,175685.54,GBP,12.9,4,"Go, Kubernetes",Gym Membership,4.18,223120.6358

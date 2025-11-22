@@ -1,0 +1,17 @@
+TC IT SERVICES - COST SAVINGS CALCULATOR,,,,,
+Outsourcing ROI Analysis Tool,,,,,
+,,,,,
+INPUT PARAMETERS,,,,,
+Number of Employees to Outsource:,5,,,,
+Average US Salary per Role:,"$100,000.00",,,Category,Amount
+Role Type:,Engineering,,,US Hiring,"$500,000.00"
+Expected Savings Percentage:,60%,,,Outsourced,"$200,000.00"
+,,,,,
+ COST ANALYSIS RESULTS,,,,COST COMPARISION VS OUTSOURCED,
+ Annual Cost (US-Based Hiring):,"$500,000.00",,,,
+ Annual Cost (Outsourced):,"$200,000.00",,,,
+ Annual Savings:,"$300,000.00",,,,
+Monthly Savings:,"$25,000.00",,,,
+,,,,,
+ 3-YEAR PROJECTION,,,,,
+Total Savings Over 3 Years:,"$900,000.00",,,,
